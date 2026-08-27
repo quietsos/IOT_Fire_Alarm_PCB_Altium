@@ -1,0 +1,11 @@
+Added Component: Designator=D4(SODFL3818X130N)
+Add component (AddParameter): Name = "Datasheet Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.3mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Rectron"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "1N4001W-T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "583-1N4001W-T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Rectron/1N4001W-T?qs=QNEnbhJQKvbnHIVMak28nQ%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=D4-1
+Added Pin To Net: NetName=NetLS1_N Pin=D4-2
+Change Net Name : Old Net Name=NetLS1_N New Net Name=NetD4_2
+Added Member To Class: ClassName=Sensor Member=Component D4 1N4001W-T

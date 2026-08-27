@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [Firealarm.PcbDoc]
+   Generated File[Firealarm.TXT]
+   Generated File[Firealarm.LDP]
+   Generated File[Firealarm.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 09:17:22 AM On 29-07-2025

@@ -1,0 +1,4 @@
+Added Component: Designator=R33(R0603)
+Added Pin To Net: NetName=GND Pin=R33-1
+Added Pin To Net: NetName=NetQ6_1 Pin=R33-2
+Added Member To Class: ClassName=Sensor Member=Component R33 10K
